@@ -1,0 +1,68 @@
+.parent{
+  background-color: hsl(47, 88%, 63%);
+  display: flex;
+  justify-content: center;
+  height: 500px;
+  width: 800px;
+
+}
+.card{
+  border-radius: 20px;
+  width: 270px;
+  background-color: white;
+  padding: 10px;
+  height: 400px;
+  margin-top: 30px;
+  box-shadow: 10px 10px 10px rgba(0,0, 0, 2);
+}
+.card:hover{
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 2) ;
+  
+}
+.img1{
+  border-radius:15px;
+  width: 260px;
+  padding-left: 5px;
+  padding-right: 15px;
+  padding-top: 10px;
+}
+button{
+  color: black;
+  background-color: hsl(47, 88%, 63%);
+  border: none;
+  border-radius: 4px;
+  padding-left: 9px;
+  padding-right: 9px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+.date{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: small;
+}
+.title{
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.content{
+  color: grey;
+  font-family: arial;
+  font-size: small;
+  line-height:18px ;
+}
+.img2{
+  height: 30px;
+  width: 30px;
+  
+}
+.img3{
+  display: flex;
+  align-items: center;
+  
+}
+.img3 img{
+  margin-right:5px;
+
+}
